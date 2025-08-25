@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { supabase } from "./lib/supabase";
+import { getSupabase } from "./lib/supabase";
 
 /**
  * RowErgSixHourLogger — meters version (mobile + Supabase realtime)
